@@ -5,6 +5,10 @@ InceptionV3 model (GoogLeNet family).
 
 Classes: glioma, meningioma, notumor, pituitary.
 
+> This repository is the **transfer-learning baseline** (InceptionV3, 91.0 % test accuracy).
+> The main project, a CNN trained from scratch with a model card, tests, CI and a Grad-CAM demo,
+> is [BrainScan](https://github.com/doughmi-ilyas/BrainScan) (94.8 % on 1,054 unseen images).
+
 ## Setup
 
 ```bash
